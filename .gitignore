@@ -1,0 +1,74 @@
+# =========================================
+# 🐍 Python
+# =========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+build/
+dist/
+
+# =========================================
+# 🧱 Django
+# =========================================
+# Database
+db.sqlite3
+*.sqlite3
+
+# Uploaded files
+media/
+# If your static files are collected here (via collectstatic)
+staticfiles/
+static_root/
+# If you keep your manually written static files somewhere else
+# DO NOT ignore `static/` if it contains your app's actual CSS/JS
+
+# Environment & config
+.env
+*.log
+*.pot
+*.pydevproject
+local_settings.py
+
+# =========================================
+# 🧰 IDEs & Editors
+# =========================================
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# =========================================
+# 🪄 Virtual Environments
+# =========================================
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# =========================================
+# 🖥 OS Files
+# =========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =========================================
+# ⚙️ Migration Cache (compiled bytecode)
+# =========================================
+**/migrations/__pycache__/
+
+# =========================================
+# 🔒 Other optional ignores
+# =========================================
+# pytest / coverage reports
+.coverage
+.tox/
+pytest_cache/
+htmlcov/
